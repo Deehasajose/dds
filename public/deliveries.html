@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deliveries</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:20px; background:#f3f4f6; color:#333; }
+    nav { margin-bottom:20px; }
+    nav a { margin-right:15px; text-decoration:none; color:#3498db; font-weight:bold; }
+    .btn { background:#3498db; color:white; padding:6px 12px; border:none; border-radius:5px; cursor:pointer; }
+    .btn:hover { background:#2980b9; }
+    table { width:100%; border-collapse:collapse; background:white; }
+    th, td { border:1px solid #ddd; padding:8px; }
+    th { background:#f9fafb; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="order.html">📝 Place Order</a>
+    <a href="deliveries.html">🚛 Check Deliveries</a>
+    <a href="stock.html">📊 Stock & Analysis</a>
+    <a href="dashboard.html">📈 Dashboard</a>
+  </nav>
+  <hr>
+
+  <h2>Delivery Orders</h2>
+  <table>
+    <tr><th>Order ID</th><th>Department</th><th>Quantity (Liters)</th><th>Priority</th><th>Status</th><th>Requested By</th><th>Actions</th></tr>
+    <tr>
+      <td>ORD-001</td><td>University ICT</td><td>10</td><td>High</td><td>In Transit</td><td>ajose saheed</td>
+      <td><button class="btn" onclick="alert('Marked as delivered (demo only).')">Mark Delivered</button></td>
+    </tr>
+  </table>
+</body>
+</html>
